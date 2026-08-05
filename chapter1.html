@@ -1,1 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 1 - My Little Vaava ❤️</title>
 
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia,serif;
+}
+
+body{
+background:linear-gradient(to bottom,#05070d,#121b2e);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+/* Stars */
+.star{
+position:fixed;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:twinkle 3s infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:.2;}
+}
+
+/* Container */
+
+.container{
+padding:60px 25px;
+max-width:800px;
+margin:auto;
+}
+
+h1{
+font-size:38px;
+margin-bottom:20px;
+color:#ffd6ec;
+}
+
+.subtitle{
+font-size:18px;
+opacity:.85;
+margin-bottom:40px;
+}
+
+img{
+width:90%;
+max-width:340px;
+border-radius:20px;
+box-shadow:0 0 25px rgba(255,255,255,.2);
+margin:25px auto;
+display:block;
+animation:fade 1.5s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+p{
+font-size:20px;
+line-height:1.9;
+margin:30px 0;
+color:#f5f5f5;
+}
+
+.next{
+display:inline-block;
+margin-top:50px;
+padding:15px 35px;
+background:#ff6fa8;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-size:18px;
+transition:.3s;
+}
+
+.next:hover{
+transform:scale(1.08);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>My Little Vaava 👶❤️</h1>
+
+<div class="subtitle">
+Your kichi kichi baby.
+</div>
+
+<img src="IMG-20260723-WA0001.jpg">
+
+<p>
+Before you became everyone's strong boy...
+you were just a tiny little baby who deserved nothing but happiness.
+</p>
+
+<img src="IMG_20240215_06272.jpg">
+
+<p>
+And even today,
+when you act like the biggest idiot,
+this little smile is the first thing I remember.
+</p>
+
+<img src="IMG_20240215_06272.jpg">
+
+<p>
+I wish I could go back in time...
+hug this tiny version of you,
+and tell him that one day,
+someone will love him with her whole heart.
+</p>
+
+<p>
+And that someone...
+is me.
+❤️
+</p>
+
+<a class="next" href="chapter2.html">
+Next Memory →
+</a>
+
+</div>
+
+<script>
+
+for(let i=0;i<120;i++){
+
+let s=document.createElement("div");
+
+s.className="star";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top=Math.random()*100+"vh";
+
+s.style.animationDelay=Math.random()*3+"s";
+
+document.body.appendChild(s);
+
+}
+
+</script>
+
+</body>
+</html>
